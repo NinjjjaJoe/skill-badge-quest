@@ -1,0 +1,457 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--sky-blue) 0%, var(--soft-yellow) 100%);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header - Bright & Playful */
+.header {
+  background: var(--white);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--edu-orange);
+  font-family: 'Fredoka', sans-serif;
+  transition: transform 0.2s;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logoIcon {
+  color: var(--edu-yellow);
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav button {
+  background: transparent;
+  color: var(--gray-700);
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.nav button:hover {
+  background: var(--sky-blue);
+  color: var(--edu-blue);
+}
+
+.homeBtn {
+  padding: 12px;
+  background: var(--edu-orange);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.homeBtn:hover {
+  background: #ff7028;
+  transform: scale(1.1);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  background: var(--white);
+  padding: 12px 0;
+  border-bottom: 2px solid var(--edu-yellow);
+}
+
+.breadcrumb .container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.breadcrumbLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: var(--edu-blue);
+  transition: opacity 0.2s;
+}
+
+.breadcrumbLink:hover {
+  opacity: 0.7;
+}
+
+/* Hero - Colorful & Inviting */
+.hero {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--edu-purple) 0%, var(--edu-pink) 100%);
+  color: var(--white);
+}
+
+.heroContent {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin-bottom: 24px;
+  color: var(--white);
+  font-family: 'Fredoka', sans-serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero p {
+  font-size: 22px;
+  margin-bottom: 40px;
+  opacity: 0.95;
+}
+
+.heroCta {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.btnPrimary {
+  padding: 16px 32px;
+  background: var(--white);
+  color: var(--edu-orange);
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s;
+}
+
+.btnPrimary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btnSecondary {
+  padding: 16px 32px;
+  background: transparent;
+  color: var(--white);
+  border: 3px solid var(--white);
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 18px;
+  transition: all 0.2s;
+}
+
+.btnSecondary:hover {
+  background: var(--white);
+  color: var(--edu-purple);
+}
+
+/* Features */
+.features {
+  padding: 80px 0;
+  background: var(--white);
+}
+
+.features h2 {
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 56px;
+  color: var(--edu-orange);
+  font-family: 'Fredoka', sans-serif;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.featureCard {
+  padding: 40px;
+  background: var(--white);
+  border: 3px solid var(--sky-blue);
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.featureCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+  border-color: var(--edu-orange);
+}
+
+.featureIcon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--white);
+}
+
+.featureCard h3 {
+  font-size: 26px;
+  margin-bottom: 12px;
+  font-family: 'Fredoka', sans-serif;
+  color: var(--edu-purple);
+}
+
+.featureCard p {
+  color: var(--gray-700);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Content Pages */
+.content {
+  padding: 60px 0;
+  min-height: 60vh;
+}
+
+.content h1 {
+  font-size: 42px;
+  margin-bottom: 40px;
+  color: var(--edu-purple);
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* Quests */
+.questGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.questCard {
+  padding: 32px;
+  background: var(--white);
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border: 3px solid var(--edu-blue);
+}
+
+.questIcon {
+  font-size: 64px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.questCard h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.questCategory {
+  color: var(--edu-orange);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.questProgress {
+  margin-bottom: 24px;
+}
+
+.progressBar {
+  height: 12px;
+  background: var(--gray-100);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--edu-green) 0%, var(--edu-blue) 100%);
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.questProgress span {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gray-700);
+}
+
+/* Badges */
+.badgeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.badgeCard {
+  padding: 32px;
+  background: var(--white);
+  border-radius: 16px;
+  text-align: center;
+  border: 3px solid var(--edu-yellow);
+  box-shadow: 0 4px 12px rgba(255, 213, 79, 0.3);
+}
+
+.badgeImage {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--edu-yellow) 0%, #ffeb3b 100%);
+  border-radius: 50%;
+  color: var(--white);
+}
+
+.badgeCard h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.badgePlaceholder {
+  padding: 60px 32px;
+  background: var(--gray-100);
+  border: 3px dashed var(--edu-orange);
+  border-radius: 16px;
+  text-align: center;
+  color: var(--gray-700);
+}
+
+.badgePlaceholder svg {
+  margin-bottom: 16px;
+  opacity: 0.4;
+}
+
+/* Parent */
+.parentGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.parentCard {
+  padding: 48px;
+  background: var(--white);
+  border-radius: 20px;
+  text-align: center;
+  border: 3px solid var(--edu-green);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.parentCard svg {
+  color: var(--edu-green);
+  margin-bottom: 20px;
+}
+
+.parentCard h3 {
+  font-size: 26px;
+  margin-bottom: 12px;
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* Footer */
+.footer {
+  padding: 48px 0;
+  background: linear-gradient(135deg, var(--edu-purple) 0%, var(--edu-blue) 100%);
+  color: var(--white);
+  margin-top: 80px;
+}
+
+.footer .container {
+  text-align: center;
+}
+
+.footerLogo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  color: var(--white);
+  font-size: 24px;
+  font-weight: 700;
+  font-family: 'Fredoka', sans-serif;
+  margin-bottom: 16px;
+  transition: transform 0.2s;
+}
+
+.footerLogo:hover {
+  transform: scale(1.05);
+}
+
+.footer p {
+  font-size: 18px;
+  margin-bottom: 24px;
+  opacity: 0.95;
+}
+
+.homeButton {
+  padding: 14px 32px;
+  background: var(--white);
+  color: var(--edu-purple);
+  border-radius: 50px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.homeButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .featureGrid,
+  .parentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCta {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "skill-badge-quest",
+  "version": "1.0.0",
+  "description": "Gamified learning platform for neuro-diverse kids with blockchain skill badges",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:polygon": "hardhat run scripts/deploy.ts --network polygon",
+    "deploy:mumbai": "hardhat run scripts/deploy.ts --network mumbai"
+  },
+  "keywords": ["education", "autism", "ADHD", "NFT", "badges", "learning"],
+  "author": "NinjjjaBot",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.4",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@types/node": "^22.19.11",
+    "dotenv": "^17.3.1",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.1.9",
+    "typescript": "~5.8.0"
+  }
+}
